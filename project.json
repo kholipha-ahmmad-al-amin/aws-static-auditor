@@ -1,0 +1,17 @@
+{
+  "number": 236,
+  "name": "aws-static-auditor",
+  "title": "AWS Static Auditor",
+  "niche": "deployable static service status page",
+  "target_user": "SaaS operators",
+  "primary_skill": "AWS configuration",
+  "secondary_skills": "Auditor, validation, documentation, privacy-aware sample data",
+  "stack": "devops",
+  "kind": "devops",
+  "workflow": "check inputs against rules and produce remediation actions for deployable static service status page.",
+  "input_data": "structured input records",
+  "expected_output": "audit report with failed rules",
+  "uniqueness": "Domain aws-static addresses deployable static service status page; workflow auditor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 24,
+  "workflow_index": 6
+}
